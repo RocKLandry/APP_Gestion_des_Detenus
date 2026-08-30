@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "645069474051",
+    "project_id": "app-gestion-detenus",
+    "storage_bucket": "app-gestion-detenus.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:645069474051:android:9ec16ec620336d154a4136",
+        "android_client_info": {
+          "package_name": "sn.gestdetenu.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "645069474051-l4t78mj9mr1mef7d94a1hbqfif3mbc6p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrwGUOZABZ1H6xbQVfpUMW86I8Nm3Nso8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "645069474051-l4t78mj9mr1mef7d94a1hbqfif3mbc6p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

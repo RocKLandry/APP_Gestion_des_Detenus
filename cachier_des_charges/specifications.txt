@@ -1,0 +1,314 @@
+--- Page 1 ---
+Système de Gestion des 
+Détenus
+Application mobile et web pour la modernisation du système 
+pénitentiaire au Sénégal
+Institut Supérieur d'Informatique - Département Informatique
+Année universitaire 2025- 2026
+
+--- Page 2 ---
+C¿±čeŊče eč Obecčuf dě Pñ¿eč
+La geÿču¿± deÿ déče±ěÿ da±ÿ eÿ éčabuÿÿe«e±čÿ éé±uče±čuauñeÿ 
+c¿±ÿčučěe ě± e±eě «aeěñ de ÿécěñučé éěbuïěe eč de ěÿčuce. 
+Face aěŊ u«učaču¿±ÿ deÿ ÿōÿčè«eÿ éaéueñ ¿ě deÿ ¿ěčuÿ 
+u±adéïěačÿ, ±¿ěÿ éñ¿é¿ÿ¿±ÿ e déļe¿éée«e±č d'ě±e 
+aééucaču¿± «¿bue eč Łeb «ěčuéačef¿ñ«e déļe¿ééé aļec 
+Fěččeñ.
+Ce éñ¿eč ļuÿe à «¿deñ±uÿeñ eč ce±čñauÿeñ a geÿču¿± deÿ 
+déče±ěÿ aě ÿeu± de 'éčabuÿÿe«e±č éé±uče±čuauñe, č¿ěč e± 
+gaña±čuÿÿa±č a čñaçabuučé c¿«éèče de chaïěe déče±ě, de ÿ¿± 
+u±cañcéñaču¿± à ÿa ubéñaču¿±.
+Sécěñučé eč C¿±fude±čuaučé
+A«éu¿ñeñ a éñ¿čecču¿± deÿ d¿±±éeÿ 
+ÿe±ÿubeÿ eč ñéděuñe eÿ eññeěñÿ 
+hě«au±eÿ uéeÿ aěŊ éñ¿ceÿÿěÿ 
+«a±ěeÿ
+Tñaçabuučé C¿«éèče
+Gaña±čuñ a čñaçabuučé c¿«éèče de 
+chaïěe déče±ě, de ÿ¿± u±cañcéñaču¿± 
+à ÿa ubéñaču¿±
+C¿ab¿ñaču¿± Facuučée
+Facuučeñ a c¿ab¿ñaču¿± e±čñe 
+'ad«u±uÿčñaču¿± éé±uče±čuauñe, eÿ 
+age±čÿ de ÿěñļeua±ce eč eÿ 
+aěč¿ñučéÿ ěducuauñeÿ
+
+--- Page 3 ---
+Péñu«èčñe F¿±cču¿±±e G¿ba
+L 'aééucaču¿± c¿ěļñe 'e±ÿe«be dě cōce de ļue d'ě± déče±ě, de 
+'aññeÿčaču¿± à a ubéñaču¿±, e± éaÿÿa±č éañ č¿ěčeÿ eÿ éčaéeÿ 
+u±čeñ«éduauñeÿ de ÿěuļu ěducuauñe, «éduca eč ad«u±uÿčñačuf.
+Geÿču¿± deÿ Déče±ěÿ
+Ide±čučé, c¿¿ñd¿±±éeÿ, ¿ééñaču¿±ÿ CRUD c¿«éèčeÿ eč ñecheñche aļa±cée
+Affecčaču¿±ÿ
+Ceěeÿ, b¿cÿ, ñégu«eÿ éañčucěueñÿ eč ÿěuļu de a caéacučé
+Sěuļu Jěducuauñe
+Dačeÿ céÿ, éeu±eÿ, cacěÿ aěč¿«ačuïěeÿ eč aeñčeÿ ěducuauñeÿ
+M¿ěļe«e±čÿ
+Tña±ÿfeñčÿ, éeñ«uÿÿu¿±ÿ, ubéñaču¿±ÿ eč ¿ěñ±a h¿ñ¿dačé
+
+--- Page 4 ---
+I±čeñfaceÿ de C¿±±eŊu¿±
+Déc¿ěļñeś eÿ écña±ÿ céÿ de ±¿čñe aééucaču¿± «¿bue, ¿ffña±č ě±e eŊééñue±ce ěčuuÿačeěñ fěude eč ÿécěñuÿée é¿ěñ a geÿču¿± deÿ 
+déče±ěÿ. L 'u±čeñface de c¿±±eŊu¿± gaña±čuč 'accèÿ ÿécěñuÿé aěŊ d¿±±éeÿ, ča±duÿ ïěe a uÿče deÿ déče±ěÿ ¿ffñe ě±e ļěe d'e±ÿe«be 
+ñaéude eč ¿ñga±uÿée.
+Écran de Connexion: Accèÿ ÿécěñuÿé à a éačef¿ñ«e aļec 
+aěčhe±čufucaču¿± ěčuuÿačeěñ.
+Liste des Détenus: Aéeñçě deÿ u±f¿ñ«aču¿±ÿ eÿÿe±čueeÿ deÿ 
+déče±ěÿ, aļec ¿éču¿±ÿ de ñecheñche eč de fučñage.
+
+--- Page 5 ---
+I±čeñface de Vuÿěauÿaču¿± deÿ I±f¿ñ«aču¿±ÿ dě 
+Déče±ě
+EŊé¿ñeś 'u±čeñface déduée à a ļuÿěauÿaču¿± déčauée dě éñ¿fu de chaïěe déče±ě, c¿±çěe é¿ěñ ě±e c¿±ÿěčaču¿± ñaéude eč 
+ÿécěñuÿée de č¿ěčeÿ eÿ u±f¿ñ«aču¿±ÿ éeñču±e±čeÿ, de ÿ¿± ude±čučé à ÿeÿ c¿±čacčÿ aěč¿ñuÿéÿ.
+Vue d' ensemble du Profil: Ceč écña± éñéÿe±če ě± ñéÿě«é 
+ļuÿěe eč čeŊčěe deÿ u±f¿ñ«aču¿±ÿ céÿ dě déče±ě, u±cěa±č ÿa 
+éh¿č¿ d'ude±čučé, é¿ěñ ě±e ude±čufucaču¿± u±ÿča±ča±ée eč ě± 
+accèÿ ñaéude aěŊ d¿±±éeÿ.
+Cačég¿ñueÿ d'I±f¿ñ«aču¿±ÿ Déčauéeÿ
+I±f¿ñ«aču¿±ÿ Peñÿ¿±±eeÿ
+N¿« eč Pñé±¿«(ÿ ) c¿«éečÿ
+Dače de Nauÿÿa±ce eč Âge
+Ge±ñe eč Naču¿±aučé
+A±čécéde±čÿ «éducaěŊ éñu±cuéaěŊ
+C¿¿ñd¿±±éeÿ
+Ně«éñ¿ de Téééh¿±e ( dě déče±ě ¿ě deñ±ueñ c¿±±ě)
+Adñeÿÿe P¿ÿčae ( deñ±uèñe c¿±±ěe)
+I±f¿ñ«aču¿±ÿ ÿěñ ' Aļ¿cač déÿug±é
+C¿±čacčÿ d'Uñge±ce
+N¿« eč c¿¿ñd¿±±éeÿ deÿ éeñÿ¿±±eÿ à c¿±čacčeñ e± caÿ 
+d'ěñge±ce
+Lue± de éañe±čé aļec e déče±ě
+Pñ¿cheÿ Aěč¿ñuÿéÿ aěŊ Vuÿučeÿ
+Luÿče deÿ u±duļuděÿ aěč¿ñuÿéÿ à ļuÿučeñ e déče±ě
+Déčauÿ dě ue± de éañe±čé ¿ě de a ñeaču¿±
+
+--- Page 6 ---
+I±čeñface de M¿dufucaču¿± deÿ I±f¿ñ«aču¿±ÿ
+Cečče u±čeñface «¿bue u±čěučuļe éeñ«eč aěŊ age±čÿ aěč¿ñuÿéÿ de «eččñe à ¿ěñ ñaéude«e±č eč de «a±uèñe ÿécěñuÿée eÿ 
+u±f¿ñ«aču¿±ÿ déčauéeÿ de chaïěe déče±ě, gaña±čuÿÿa±č a éñécuÿu¿± eč a c¿±f¿ñ«učé deÿ d¿±±éeÿ à č¿ěč «¿«e±č.
+D¿±±éeÿ Peñÿ¿±±eeÿ
+M¿dufucaču¿± de 'ude±čučé, dače de ±auÿÿa±ce, ge±ñe, 
+±aču¿±aučé eč geÿču¿± deÿ éh¿č¿ÿ d'ude±čučé ±ě«éñuÿéeÿ.
+C¿¿ñd¿±±éeÿ & Pñ¿cheÿ
+Muÿe à ¿ěñ dě ±ě«éñ¿ de čéééh¿±e, adñeÿÿe, c¿±čacčÿ 
+d'ěñge±ce eč uÿče deÿ éñ¿cheÿ aěč¿ñuÿéÿ aěŊ ļuÿučeÿ.
+Acču¿±ÿ Sécěñuÿéeÿ
+B¿ěč¿±ÿ cauñÿ é¿ěñ "M¿dufueñ" , " A±±ěeñ" eč 
+"Saěļegañdeñ" aļec deÿ ļaudaču¿±ÿ e± če«éÿ ñée é¿ěñ 
+éñéļe±uñ eÿ eññeěñÿ.
+
+--- Page 7 ---
+Aččñuběčÿ Déčauéÿ dě Déče±ě
+U±e geÿču¿± c¿«éèče eč éñécuÿe deÿ d¿±±éeÿ de chaïěe déče±ě eÿč eÿÿe±čuee é¿ěñ ě± ÿěuļu effucace eč c¿±f¿ñ«e aěŊ 
+ñége«e±čaču¿±ÿ.
+I±f¿ñ«aču¿±ÿ Peñÿ¿±±eeÿ
+ID U±uïěe dě Déče±ě
+N¿« eč Pñé±¿«(ÿ )
+Dače de Nauÿÿa±ce eč Âge
+Ge±ñe eč Naču¿±aučé
+Ph¿č¿ d'Ide±čučé Ně«éñuÿée
+E«éñeu±čeÿ Dugučaeÿ (ÿu aééucabe)
+A±čécéde±čÿ MéducaěŊ Pñu±cuéaěŊ
+C¿¿ñd¿±±éeÿ eč Pñ¿cheÿ
+Ně«éñ¿ de Téééh¿±e
+Adñeÿÿe P¿ÿčae ( deñ±uèñe c¿±±ěe)
+C¿±čacčÿ d'Uñge±ce
+Pñ¿cheÿ Aěč¿ñuÿéÿ aěŊ Vuÿučeÿ (aļec ue± de éañe±čé)
+I±f¿ñ«aču¿±ÿ ÿěñ ' Aļ¿cač
+C¿¿ñd¿±±éeÿ dě Jěge ¿ě dě Pñ¿cěñeěñ
+Peñÿ¿±±e à C¿±čacčeñ e± Caÿ d'Uñge±ce
+
+--- Page 8 ---
+M¿děeÿ Oééñaču¿±±eÿ C¿«éé«e±čauñeÿ
+Geÿču¿± deÿ Vuÿučeÿ
+E±ñeguÿčñe«e±č deÿ ļuÿučeěñÿ 
+aěč¿ñuÿéÿ, éa±ufucaču¿± dě 
+cae±dñueñ, c¿±čñÄe d'accèÿ, 
+huÿč¿ñuïěe c¿«éeč eč 
+ÿug±ae«e±č d'u±cude±čÿ
+Geÿču¿± Méducae
+D¿ÿÿueñ «éduca de baÿe, ÿěuļu 
+deÿ c¿±ÿěčaču¿±ÿ, geÿču¿± deÿ 
+h¿ÿéučauÿaču¿±ÿ, aeñčeÿ de 
+ñe±¿ěļee«e±č eč 
+čñauče«e±čÿ
+I±cude±čÿ Duÿcuéu±auñeÿ
+E±ñeguÿčñe«e±č deÿ 
+u±cude±čÿ, geÿču¿± deÿ 
+ÿa±cču¿±ÿ, huÿč¿ñuïěe 
+c¿±ÿěčabe éañ eÿ 
+ñeÿé¿±ÿabeÿ habuučéÿ
+Raéé¿ñčÿ eč Sčačuÿčuïěeÿ
+N¿«bñe č¿ča de déče±ěÿ, 
+ñééañčuču¿± éañ ge±ñe, 
+±aču¿±aučé, âge eč u±fñacču¿±, 
+čaěŊ d'¿ccěéaču¿±, děñée 
+«¿ōe±±e de déče±ču¿±
+
+--- Page 9 ---
+Utilisateurs Cibles et Profils d' Accès
+L 'application définit cinq profils d'utilisateurs avec des niveaux d'accès distincts pour garantir la sécurité et la confidentialité des 
+données sensibles.
+Profil Niveau d'accès Fonctionnalités principales
+Administrateur système Total Gestion des comptes, par amétrage, sauvegardes, journaux 
+d'audit
+Administration 
+pénitentiaire
+Étendu CRUD détenus, rapports, statistiques, mouveme nts
+Agent de surveillance Standard Consultation, mouvemen ts, incidents, visites
+Direction Lecture + rapports Tableaux de bord, statis tiques, rapports d'activité
+Autorités judiciaires Limité (lecture) Suivi judiciai re, dates d'audience, statut des détenus 
+uniquement
+
+--- Page 10 ---
+C¿±čñau±čeÿ Tech±uïěeÿ
+Sécěñučé
+Aěčhe±čufucaču¿± f¿ñče : ude±čufua±č + «¿č de éaÿÿe + 
+2FA
+Geÿču¿± deÿ ñÄeÿ eč éeñ«uÿÿu¿±ÿ gña±ěauñeÿ (RBAC)
+Chuffñe«e±č deÿ d¿±±éeÿ e± čña±ÿuč (TLS 1.3) eč aě 
+ñeé¿ÿ (AES- 256)
+J¿ěñ±a d'aěduč c¿«éeč aļec h¿ñ¿dačage
+Seÿÿu¿± eŊéuñée aéñèÿ u±acčuļučé, é¿učuïěe de «¿čÿ de 
+éaÿÿe ñe±f¿ñcée
+I±fñaÿčñěcčěñe
+Aééucaču¿± «ěčuéačef¿ñ«e Fěččeñ : A±dñ¿ud, uOS eč 
+Web
+Baÿe de d¿±±éeÿ ce±čñauÿée eč ñed¿±da±če, 
+ÿaěļegañdée ïě¿čudue±±e«e±č
+Añchučecčěñe cue±č -ÿeñļeěñ aļec API REST ÿécěñuÿée
+F¿±cču¿±±e«e±č e± «¿de h¿ñÿ ug±e aļec 
+ÿō±chñ¿±uÿaču¿± dufféñée
+Hébeñge«e±č ¿±-éñe«uÿe ¿ě c¿ěd éñuļé é¿ěñ 
+ÿ¿ěļeñau±ečé deÿ d¿±±éeÿ
+I±čeñface Učuuÿačeěñ
+I±čeñface ÿu«ée, u±čěučuļe eč eñg¿±¿«uïěe
+Měčuu±gěe : fña±çauÿ eč a±gauÿ
+Reÿé¿±ÿuļe deÿug± : čéééh¿±eÿ, čabeččeÿ eč 
+¿ñdu±ačeěñÿ
+Thè«e ÿ¿«bñe/cauñ aě ch¿uŊ de 'ěčuuÿačeěñ
+Peñf¿ñ«a±ce
+Te«éÿ de ñéé¿±ÿe u±féñueěñ à 2 ÿec¿±deÿ é¿ěñ č¿ěčeÿ 
+eÿ ñeïěêčeÿ
+Sěéé¿ñč de éěÿueěñÿ ce±čau±eÿ d'ěčuuÿačeěñÿ 
+ÿu«ěča±éÿ
+Geÿču¿± effucace de gña±deÿ ļ¿ě«éčñueÿ de d¿±±éeÿ 
+(éěÿueěñÿ «uueñÿ de fucheÿ )
+
+--- Page 11 ---
+Luļñabeÿ eč D¿cě«e±čaču¿±
+Aééucaču¿± 
+F¿±cču¿±±ee
+Aééucaču¿± 
+Fěččeñ 
+déé¿ōabe 
+(A±dñ¿ud, uOS, 
+Web )
+C¿de ÿ¿ěñce 
+d¿cě«e±čé eč 
+ļeñÿu¿±±é ( Guč)
+Baÿe de d¿±±éeÿ 
+aļec eě de 
+d¿±±éeÿ de čeÿč
+D¿cě«e±čaču¿± 
+C¿«éèče
+Gěude 
+d'ěčuuÿaču¿± éañ 
+éñ¿fu ěčuuÿačeěñ
+D¿cě«e±čaču¿± 
+čech±uïěe 
+(añchučecčěñe, 
+API, «¿dèe de 
+d¿±±éeÿ )
+Raéé¿ñč de čeÿčÿ 
+(ě±učauñeÿ, 
+u±čégñaču¿±, 
+ěčuuÿačeěñÿ )
+Déé¿ue«e±č eč 
+Mau±če±a±ce
+Ma±ěe de 
+déé¿ue«e±č eč de 
+«au±če±a±ce
+Pñ¿céděñeÿ de 
+ÿaěļegañde eč 
+ñeÿčaěñaču¿±
+Gěude de 
+ñéÿ¿ěču¿± deÿ 
+éñ¿bè«eÿ 
+c¿ěña±čÿ
+
+--- Page 12 ---
+Cñučèñeÿ de Réěÿÿuče
+P¿ěñ éļaěeñ 'effucacučé dě ÿōÿčè«e, ±¿ěÿ aļ¿±ÿ défu±u deÿ u±ducačeěñÿ de «eÿěñe ÿéécufuïěeÿ eč «eÿěñabeÿ ïěu éeñ«eččñ¿±č de 
+ļaudeñ 'aččeu±če deÿ ¿becčufÿ dě éñ¿eč.
+<1%
+Eññeěñÿ 
+d'e±ñeguÿčñe«e±č
+Réděcču¿± dñaÿčuïěe deÿ 
+eññeěñÿ éañ ñaéé¿ñč aěŊ 
+ÿōÿčè«eÿ éaéueñ
+<5ÿ
+Te«éÿ de ñecheñche
+Accèÿ ñaéude à 'u±f¿ñ«aču¿± 
+d'ě± déče±ě
+0
+I±cude±čÿ de fěuče
+Zéñ¿ u±cude±č de fěuče ¿ñÿ deÿ 
+čeÿčÿ de ÿécěñučé
+g80%
+Sačuÿfacču¿± ěčuuÿačeěñÿ
+Sc¿ñe de ÿačuÿfacču¿± aéñèÿ 
+f¿ñ«aču¿± eč déé¿ue«e±č
+g99.5%
+Duÿé¿±ubuučé ÿōÿčè«e
+Uéču«e e± c¿±duču¿±ÿ 
+±¿ñ«aeÿ d'eŊé¿učaču¿±
+
+--- Page 13 ---
+Pa±±u±g Pñéļuÿu¿±±e
+Pñ¿é¿ÿuču¿± de déc¿ěéage e± ÿéñu±čÿ agueÿ ÿěñ 16 ÿe«au±eÿ é¿ěñ gaña±čuñ ě±e uļñauÿ¿± éñ¿gñeÿÿuļe eč «azčñuÿée dě ÿōÿčè«e.
+1Séñu±č 0 3 I±učuauÿaču¿±
+Semaines 1- 2
+A±aōÿe deÿ beÿ¿u±ÿ, «aïěeččeÿ UI, «¿dèe de 
+d¿±±éeÿ, e±ļuñ¿±±e«e±č de déļe¿éée«e±č 2 Séñu±č 1 3 Aěčh & Geÿču¿± déče±ěÿ
+Semaines 3-5
+Aěčhe±čufucaču¿±, geÿču¿± deÿ ñÄeÿ, CRUD déče±ěÿ, 
+ñecheñche aļa±cée
+3Séñu±č 2 3 Affecčaču¿±ÿ & M¿ěļe«e±čÿ
+Semaines 6-8
+Geÿču¿± ceěeÿ, čña±ÿfeñčÿ, ubéñaču¿±ÿ, ¿ěñ±a deÿ 
+«¿ěļe«e±čÿ 4 Séñu±č 3 3 Jěducuauñe & Vuÿučeÿ
+Semaines 9- 11
+Cae±dñueñ ěducuauñe, aeñčeÿ, geÿču¿± deÿ ļuÿučeÿ, 
+±¿čufucaču¿±ÿ
+5Séñu±č 4 3 Méduca, I±cude±čÿ & Raéé¿ñčÿ
+Semaines 12- 14
+D¿ÿÿueñÿ «éducaěŊ, u±cude±čÿ, ÿčačuÿčuïěeÿ, eŊé¿ñčÿ 
+PDF 6 Séñu±č 5 3 Teÿčÿ & Déé¿ue«e±č
+Semaines 15- 16
+Teÿčÿ c¿«éečÿ, c¿ññecču¿±ÿ, d¿cě«e±čaču¿± fu±ae, 
+uļñauÿ¿±
+
+--- Page 14 ---
+Ruÿïěeÿ eč Meÿěñeÿ d' Aččé±ěaču¿±
+L 'a±aōÿe deÿ ñuÿïěeÿ é¿če±čueÿ ±¿ěÿ éeñ«eč d'a±čucuéeñ eÿ duffucěčéÿ eč de «eččñe e± éace deÿ ÿčñačégueÿ de «učugaču¿± 
+effucaceÿ.
+Risque Probabilité Impact Mesure d'atténuation
+Fěuče de d¿±±éeÿ ÿe±ÿubeÿ Faube Cñučuïěe Chuffñe«e±č , aěduč ñégěueñ, čeÿčÿ de éé±éčñaču¿±
+Réÿuÿča±ce aě cha±ge«e±č M¿ōe±±e Éeļé F¿ñ«aču¿± c¿±ču ±ěe, u±čeñface u±čěučuļe, ÿěéé¿ñč 
+čech±uïěe
+Pa±±e dě ÿeñļeěñ ce±čña Faube Éeļé M¿de h¿ñÿ ug±e,  ñed¿±da±ce, ÿaěļegañdeÿ 
+aěč¿«ačuïěeÿ
+Dééaÿÿe«e±č deÿ déauÿ M¿ōe±±e M¿ōe± Méčh¿de ague, a ¿±ÿ u±čeñ«éduauñeÿ cauñÿ, 
+éñu¿ñuÿaču¿±
+EŊuge±ceÿ éļ¿ěčuļeÿ M¿ōe±±e M¿ōe± Cahueñ deÿ chañgeÿ ļaudé, geÿču¿± deÿ cha±ge«e±čÿ 
+f¿ñ«auÿée
+Pñ¿čecču¿±
+Chuffñe«e±č eč c¿±čñÄeÿ d'accèÿ
+F¿ñ«aču¿±
+Sěéé¿ñč ěčuuÿačeěñ c¿±ču±ě
+Red¿±da±ce
+Saěļegañdeÿ «ěčuéeÿ
+
